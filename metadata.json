@@ -1,0 +1,5 @@
+{
+  "name": "Property Detail Dashboard",
+  "description": "A modern SaaS property detail page with map integration, summary bars, and data tables.",
+  "requestFramePermissions": []
+}
